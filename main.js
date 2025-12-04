@@ -1,5 +1,5 @@
 function helloWorld() {
-  console.log('Hello World');
+  console.log('Hello New World');
 }
 
 // Export for use in other modules
